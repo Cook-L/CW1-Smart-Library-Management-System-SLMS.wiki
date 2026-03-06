@@ -8,7 +8,7 @@ The following non-functional requirements are split into the conventional sectio
 * Reliability. 
 * Maintainability.
 
-I have done this as it clearly defines the characteristic associated with each requirement and ensures that no area of the SLMS is neglected. 
+_I have done this as it clearly defines the characteristic associated with each requirement and ensures that no area of the SLMS is neglected._
 
 ### Performance
 
