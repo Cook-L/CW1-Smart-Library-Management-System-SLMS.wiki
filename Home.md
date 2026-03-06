@@ -15,7 +15,7 @@ This project is part of the Object Oriented Programming Module under the BSc. fo
 
 **Pages**
 
-The following Github Repository includes all the documentation for the project, from requirements to future action. 
+The following Github Wiki includes all the documentation for the project, from requirements to future action. 
 
 These Wiki pages are the following: 
 
