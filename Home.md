@@ -9,7 +9,7 @@ It will include key functionality such as:
 * User profile manipulation by those with permission.
 * Book availability classification and tracking. 
 
-_To see an extended list of requirements, see the [Functional Requirements](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Functional-Requirements) and the [Non-Functional Requirements](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Non%E2%80%90Functional-Requirements) page. _
+_To see an extended list of requirements, see the [Functional Requirements](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Functional-Requirements) and the [Non-Functional Requirements](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Non%E2%80%90Functional-Requirements) page._
 
 This project is part of the Object Oriented Programming Module under the BSc. for Game Development in Buckinghamshire New University. 
 
