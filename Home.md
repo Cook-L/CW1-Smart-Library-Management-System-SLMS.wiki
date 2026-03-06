@@ -1,4 +1,4 @@
-**Description**
+**Project Overview**
 
 This is a "Smart Library" application to be used by the City Library. It will be used by library-goers, librarians and admins. 
 
