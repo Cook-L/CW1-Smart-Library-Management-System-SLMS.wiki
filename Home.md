@@ -1,6 +1,27 @@
 **Description**
 
-This is a "Smart Library" application designed to help those at the City Library. It will be used by: library-goers, librarians and admins. 
-It will include functions such as borrowing and returning of books, current availability, user sign-ins and more as detailed in my requirements. 
+This is a "Smart Library" application to be used by the City Library. It will be used by library-goers, librarians and admins. 
 
-This project is part of a module under the Buckinghamshire New University's Games Development BSc. for the Object Oriented Programming module. 
+It will include key functionality such as: 
+* Book borrowing and returning. 
+* A user log-in system. 
+* A database to capture books in the library. 
+* User profile manipulation by those with permission.
+* Book availability classification and tracking. 
+
+To see an extended list of requirements, see the [Functional Requirements](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Functional-Requirements) and the [Non-Functional Requirements](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Non%E2%80%90Functional-Requirements) page. 
+
+This project is part of the Object Oriented Programming Module under the BSc. for Game Development in Buckinghamshire New University. 
+
+**Pages**
+
+For my documentation, I have created a Github repository that goes through the process of planning this application along with a possible future amendment I would recommend. 
+
+These Wiki pages are the following: 
+
+* [Home](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki)
+* [text](url)
+* [text](url)
+* [text](url)
+* [text](url)
+
