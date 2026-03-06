@@ -26,5 +26,5 @@ These Wiki pages are the following:
 * [System Design - Psuedocode](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/System-Design-%E2%80%90-Pseudocode)
 * [System Design - UML](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/System-Design-%E2%80%90-UML)
 * [Test Strategy](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Test-Strategy)
-* [Recommended Future Action](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Upgrade-%E2%80%90-GUI)
+* [Recommended Future Action](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Recommended-Future-Action)
 
