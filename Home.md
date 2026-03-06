@@ -20,8 +20,11 @@ For my documentation, I have created a Github repository that goes through the p
 These Wiki pages are the following: 
 
 * [Home](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki)
-* [text](url)
-* [text](url)
-* [text](url)
-* [text](url)
+* [Functional Requirements](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Functional-Requirements)
+* [Non-Functional Requirements](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Non%E2%80%90Functional-Requirements)
+* [Project Constraints](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Project-Constraints)
+* [System Design - Psuedocode](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/System-Design-%E2%80%90-Pseudocode)
+* [System Design - UML](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/System-Design-%E2%80%90-UML)
+* [Test Strategy](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Test-Strategy)
+* [Recommended Future Action](https://github.com/Cook-L/CW1-Smart-Library-Management-System-SLMS/wiki/Upgrade-%E2%80%90-GUI)
 
