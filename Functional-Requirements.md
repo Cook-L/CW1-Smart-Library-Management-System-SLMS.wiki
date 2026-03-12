@@ -35,11 +35,11 @@ I have also amended all assumptions made in this project that the brief doesn't 
 
 ### Assumptions Made and Justifications
 
-* A1) - Both Librarians and Administrators would likely want to use the system and therefore will need the same functionality as members, if not, two accounts would be needed which is unneeded clutter - This will be reflected in my class structures later on. 
-* A2) - Account creation will proceed with a member and an administrator present, allowing account creation unsupervised could pose risks in the future for the system, i.e. mass account creation, profanity, etc.   
+* A1) - Both Librarians and Administrators would likely want to use the system and therefore will need the same functionality as members, if not, two accounts would be needed in order for a librarian to borrow a book, that is unneeded clutter - This will be reflected in my class structures later on. 
+* A2) - Account creation will be done with a member and an administrator present, allowing account creation unsupervised could pose risks in the future for the system, i.e. mass account creation, profanity, etc.   
 * A3) - No information is given on the timeline of borrowing, as this is the case, I will assume for this application that every book can be borrowed for a week. In a real case study, this would be likely much more complicated based on demand and librarian insights however I am lacking that information. Later on, if this was adapted, changes would be made to better reflect the borrowing timeline.
-* A4) - The system will currently not email a user based on notifications, however they will be shown to the user in the terminal, the added set-up of an API may prove to be more work and constant emails if the system goes awry will only warrant issues. It is expected that if the user is not in the library itself and a book is past due, the librarian will handle this. 
-* A5) - The system will be housed on suitable hardware to be usable, this means that: 
+* A4) - The system will not directly email library members with notifications, while this would be a good approach in a real-world scenario. For a console-line application within a time-frame, sticking to the scope of the project is ideal, the inclusion of either an API approach or a library without proper planning will add extra strain to the system and will lose focus of the core functionality. That being said, in the future with the proper planning, an emailing system would be a good addition, I will take proper note of that in the future developments section of the Wiki. 
+* A5) - The system will be housed on suitable, usable and functional hardware, this means that: 
 1. There is a suitably sized and functional screen to display the program.
 1. There is a suitable amount of storage to store both the users and the books of the library with space to expand. 
 1. The hardware used can run the C++ program itself.
