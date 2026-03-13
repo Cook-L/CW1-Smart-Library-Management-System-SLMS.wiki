@@ -1,6 +1,24 @@
 ### Scope of Project
 
+The new city library library system does the following: 
+* Handles the borrowing and retrieving process for members.
+* Allows librarians to manage the library through their admin controls. 
+* Sends notifications to the members when needed. 
+* Automatically deals with book inventory and tracking. 
+* Gives administrators to ability to manipulate, delete and create member profiles
 
+The following members will be using the system: 
+* Members
+* Administrators 
+* Librarians. 
+
+The following features are features outside of the current project scope: 
+* Email notifications.
+* GUI integration. 
+* A mobile application instead of an on-location terminal. 
+* Payment and banking integration if anything can be purchased at the library. 
+* An online database instead of in-terminal approach. 
+* Integration with external libraries or systems of any kind i.e. administrators could change details remotely.
 
 ### Assumptions Made and Justifications
 
