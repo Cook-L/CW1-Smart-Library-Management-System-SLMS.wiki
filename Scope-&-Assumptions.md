@@ -5,11 +5,11 @@ The new city library library system does the following:
 * Allows librarians to manage the library through their admin controls. 
 * Sends notifications to the members when needed. 
 * Automatically deals with book inventory and tracking. 
-* Gives administrators to ability to manipulate, delete and create member profiles
+* Gives administrators to ability to manipulate, delete and create member profiles.
 
 The following members will be using the system: 
-* Members
-* Administrators 
+* Members.
+* Administrators. 
 * Librarians. 
 
 The following features are features outside of the current project scope: 
