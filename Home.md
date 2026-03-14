@@ -13,6 +13,8 @@ _To see an extended list of requirements, see the [Functional Requirements](http
 
 This project is part of the Object Oriented Programming Module under the BSc. for Game Development in Buckinghamshire New University. 
 
+***
+
 **Pages**
 
 The following Github Wiki includes all the documentation for the project, from requirements to future action. 
