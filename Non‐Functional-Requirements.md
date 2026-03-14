@@ -7,7 +7,9 @@ The following non-functional requirements are split into the conventional sectio
 * Reliability. 
 * Maintainability.
 
-These conventional sections have been used as they are the standard for viewing non-functional requirements and they ensure coverage of the project is optimal.
+These conventional sections have been used as they are the standard for viewing non-functional requirements and ensure coverage of the project is optimal.
+
+***
 
 ### Performance
 
