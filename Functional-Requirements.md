@@ -2,7 +2,6 @@
 
 This section covers the capabilities and systems that must be delivered by my system. 
 These requirements have been split into what system actor it refers to (Member, Librarian and Administrator) for readability and clarity. 
-I have also amended all assumptions made in this project that the brief doesn't cover and will provide more context for my existing requirements, as well as this, I have justified each of my assumptions to explain the rationale behind each one. 
 
 ### Members
 
