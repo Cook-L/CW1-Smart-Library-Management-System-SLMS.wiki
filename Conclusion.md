@@ -8,13 +8,16 @@ For your usage, here are the usernames and passwords of users in the High Wycomb
 
 ### Member
 Username: LCook
+
 Password: P@ssW0rd
 
 ### Admin
 Username: GabeN
+
 Password: ValveCEO
 
 ### Librarian
 Username: Wesk
+
 Password: EvilResident
 
